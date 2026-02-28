@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-ice-cold: #a0d2eb;
+  --color-freeze-purple: #e5eaf5;
+  --color-medium-purple: #d0bdf4;
+  --color-purple-pain: #8458B3;
+  --color-heavy-purple: #a28089;
+}
+
+@layer base {
+  body {
+    @apply bg-freeze-purple text-slate-900;
+  }
+}
+
+.markdown-body {
+  @apply space-y-4;
+}
+
+.markdown-body p {
+  @apply leading-relaxed;
+}
+
+.markdown-body ul {
+  @apply list-disc list-inside space-y-1;
+}

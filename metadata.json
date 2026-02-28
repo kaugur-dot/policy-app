@@ -1,0 +1,5 @@
+{
+  "name": "GovPolicy Workflow Engine",
+  "description": "Converts unstructured government policy documents into actionable step-by-step workflows and decision trees with automated rule validation.",
+  "requestFramePermissions": []
+}
